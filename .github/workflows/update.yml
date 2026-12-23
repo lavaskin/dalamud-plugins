@@ -26,6 +26,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main
 
       - name: Build combined repo.json
         env:
@@ -34,6 +36,8 @@ jobs:
 
       - name: Commit and push if changed
         run: |
+          git fetch origin main
+          git reset --hard origin/main
           cp "$RUNNER_TEMP/repo.json" repo.json
           if git diff --quiet repo.json; then
             echo "::notice::repo.json is already up to date"
