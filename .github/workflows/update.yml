@@ -28,6 +28,8 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Build combined repo.json
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: .github/scripts/build-repo.sh plugins.json > "$RUNNER_TEMP/repo.json"
 
       - name: Commit and push if changed
