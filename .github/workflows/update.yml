@@ -1,0 +1,44 @@
+name: Update repo.json
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - plugins.json
+      - .github/scripts/build-repo.sh
+  repository_dispatch:
+    types: [plugin-released]
+  workflow_dispatch:
+  schedule:
+    - cron: '0 */6 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-repo
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Update repo.json
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build combined repo.json
+        run: .github/scripts/build-repo.sh plugins.json > "$RUNNER_TEMP/repo.json"
+
+      - name: Commit and push if changed
+        run: |
+          cp "$RUNNER_TEMP/repo.json" repo.json
+          if git diff --quiet repo.json; then
+            echo "::notice::repo.json is already up to date"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add repo.json
+          git commit -m "Update repo.json"
+          git push origin main

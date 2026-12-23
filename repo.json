@@ -1,0 +1,63 @@
+[
+  {
+    "Author": "lavaskin",
+    "Name": "Mentor Roulette Tracker",
+    "InternalName": "MentorRouletteTracker",
+    "AssemblyVersion": "1.4.0.0",
+    "Description": "Keeps track of your Mentor Roulette runs, with their wipes, the party's deaths and your time, and logs them to your account on Mentor Roulette Tracker (mentorroulette.com).",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/lavaskin/mentor-roulette-plugin",
+    "Tags": [
+      "mentor",
+      "roulette",
+      "duty",
+      "tracker",
+      "stats"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/lavaskin/mentor-roulette-plugin/main/images/icon.png",
+    "Punchline": "Logs your Mentor Roulette runs to Mentor Roulette Tracker.",
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/lavaskin/mentor-roulette-plugin/releases/download/v1.4.0/MentorRouletteTracker.zip",
+    "DownloadLinkUpdate": "https://github.com/lavaskin/mentor-roulette-plugin/releases/download/v1.4.0/MentorRouletteTracker.zip",
+    "DownloadLinkTesting": "https://github.com/lavaskin/mentor-roulette-plugin/releases/download/v1.4.0/MentorRouletteTracker.zip",
+    "Changelog": "### Added\n\n- Each run records the party's deaths, alliance raids included, and the site shows them.\n- The runs window has a Deaths column.\n\n### Fixed\n\n- Wipes in dungeons and guildhests are counted now.",
+    "LastUpdate": "1795768458",
+    "IsHide": false,
+    "IsTestingExclusive": false
+  },
+  {
+    "Author": "lavaskin",
+    "Name": "Collection Sync",
+    "InternalName": "CollectionSync",
+    "AssemblyVersion": "0.3.0.0",
+    "Description": "Keeps Penumbra variant collections in sync live with customizable option-remapping rules (body types, sizes, races, or pure mirroring), and automatically switches your active Penumbra collection based on your Glamourer design or character race.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/lavaskin/collection-sync",
+    "Tags": [
+      "penumbra",
+      "glamourer",
+      "collections",
+      "sync"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://raw.githubusercontent.com/lavaskin/collection-sync/main/images/icon.png",
+    "Punchline": "Sync Penumbra collections with customizable option remapping, and auto-switch collections by Glamourer design or race.",
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/lavaskin/collection-sync/releases/download/v0.3.0/CollectionSync.zip",
+    "DownloadLinkUpdate": "https://github.com/lavaskin/collection-sync/releases/download/v0.3.0/CollectionSync.zip",
+    "DownloadLinkTesting": "https://github.com/lavaskin/collection-sync/releases/download/v0.3.0/CollectionSync.zip",
+    "Changelog": "### Added\n\n- Plugin icon for Dalamud's installer.",
+    "LastUpdate": "1798014701",
+    "IsHide": false,
+    "IsTestingExclusive": false
+  }
+]
